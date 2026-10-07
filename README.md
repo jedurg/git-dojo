@@ -1,1 +1,2 @@
 # Git Dojo
+Hello world!
